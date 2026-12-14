@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260">
+  <defs>
+    <g id="window" stroke="#2041a3" stroke-width="3">
+      <path fill="#2041a3" d="M0 0h23v42H0z"/>
+      <path stroke="#fff9e9" d="M4 21h16M11 0v42"/>
+      <path d="M-4-3h31M-2 46h28"/>
+    </g>
+    <g id="house" stroke="#2041a3" stroke-width="3" fill="#fff9e9">
+      <path d="M0 0h140v226H0z"/>
+      <path d="M-5 0h150v10H-5zM0 18h140M0 87h140M0 160h140"/>
+      <use href="#window" x="16" y="29"/><use href="#window" x="58" y="29"/><use href="#window" x="100" y="29"/>
+      <use href="#window" x="16" y="102"/><use href="#window" x="58" y="102"/>
+      <path fill="#2041a3" d="M94 162v-48a15 15 0 0 1 30 0v48z"/>
+      <path fill="#fff9e9" d="M92 161h35v9h-4v9h-4v9h-4v9h-4v9H35v-9h9v-9h9v-9h9v-9h9v-9z"/>
+      <path d="M70 170h52m-61 9h58m-67 9h63m-72 9h67M34 197v-24l39-36h19v23"/>
+    </g>
+  </defs>
+  <circle cx="647" cy="89" r="74" fill="#ff653f"/>
+  <path fill="#2041a3" d="M272 36l40-28 40 28zM279 38h66v50h-66z"/>
+  <path fill="none" stroke="#2041a3" stroke-width="5" d="M284 87l-8 47 64-47 8 47-64-47"/>
+  <use href="#house" x="-22" y="76"/><use href="#house" x="118" y="53"/>
+  <use href="#house" x="258" y="111"/><use href="#house" x="398" y="65"/>
+  <use href="#house" x="538" y="140"/><use href="#house" x="678" y="101"/>
+  <use href="#house" x="818" y="62"/>
+</svg>

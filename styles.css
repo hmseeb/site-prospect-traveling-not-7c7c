@@ -18,7 +18,7 @@
   --white:      #ffffff;
   --gold:       #9a6a10;
 
-  --font-head: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-head: "Source Serif 4", Cambria, Georgia, serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
   --wrap: 1140px;
@@ -186,6 +186,37 @@ img, svg { max-width: 100%; }
 }
 .hero-grid { display: grid; gap: 2.5rem; }
 .hero-copy h1 { margin-bottom: 1rem; }
+main .hero { background: #fff9e9; border-block: 4px double #2041a3; }
+.hero .hero-grid { display: block; max-width: 1050px; }
+.hero-copy { text-align: center; }
+.hero-copy .eyebrow, .hero-panel dt, .services .eyebrow {
+  font-family: "Courier New", monospace;
+  color: #2041a3;
+}
+.hero .hero-copy h1 {
+  max-width: none;
+  margin: 0 auto;
+  font-size: clamp(2.7rem, 6.4vw, 5.7rem);
+  color: #163384;
+  line-height: 1.05;
+  letter-spacing: -.05em;
+}
+.hero-copy img { display: block; width: 100%; height: auto; margin: 24px auto; border-bottom: 4px solid #2041a3; }
+.hero-copy .lede { margin-inline: auto; max-width: 62ch; }
+.hero-copy .cta-row, .hero-copy .rating-card { justify-content: center; margin-inline: auto; }
+.hero .hero-panel {
+  margin-top: 40px;
+  background: transparent;
+  border: 1px dashed #2041a3;
+  box-shadow: none;
+  border-radius: 0;
+}
+.hero-panel .panel-title, .hero-panel .panel-list dd, .hero-panel .panel-foot { color: var(--ink); }
+.hero-panel .panel-list dt, .hero-panel .panel-foot a { color: #2041a3; }
+.hero-panel .panel-foot a:hover { color: var(--accent-dk); }
+@media (min-width: 760px) {
+  .hero-panel .panel-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 40px; }
+}
 .lede { font-size: clamp(1.05rem, 2.6vw, 1.2rem); color: var(--ink-soft); max-width: 56ch; }
 
 .cta-row {
